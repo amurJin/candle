@@ -1,0 +1,3 @@
+# Tắt index toàn bộ website đối với các công cụ tìm kiếm
+User-agent: *
+Disallow: /

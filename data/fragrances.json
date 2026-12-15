@@ -1,0 +1,149 @@
+{
+  "brand": {
+    "name": "Ourénos",
+    "studioName": "Ourénos Studio",
+    "tagline": "Ánh sáng ấm cho những khoảnh khắc chậm",
+    "founded": 2020,
+    "address": "42/18 Xuân Thủy, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "shortAddress": "42/18 Xuân Thủy, Thảo Điền, TP. Thủ Đức, TP. HCM",
+    "hours": "09:00 – 20:00 (Thứ Hai – Chủ Nhật)",
+    "email": "hello@ourenos.com",
+    "phone": "0900 000 000",
+    "mapsUrl": "https://maps.google.com/?q=Thao+Dien+Thu+Duc+Ho+Chi+Minh",
+    "social": {
+      "facebook": "https://www.facebook.com/ourenos.candle",
+      "zalo": "https://zalo.me/0900000000",
+      "tiktok": "https://www.tiktok.com/@ourenos.candle"
+    }
+  },
+  "pyramid": [
+    {
+      "tier": "top",
+      "badge": "Tầng Đầu · 30%",
+      "title": "Khởi phát tươi sáng",
+      "description": "Cam bergamot, sả chanh và lá xanh bay hơi nhanh trong 15 phút đầu, tạo ấn tượng trong trẻo ngay khi châm bấc."
+    },
+    {
+      "tier": "middle",
+      "badge": "Tầng Giữa · 50%",
+      "title": "Linh hồn mùi hương",
+      "description": "Trà trắng, hoa nhài và thảo mộc tỏa hương ổn định khi bể sáp lan đều, định hình bầu không khí chủ đạo của căn phòng."
+    },
+    {
+      "tier": "base",
+      "badge": "Tầng Cuối · 20%",
+      "title": "Lưu hương trầm ấm",
+      "description": "Gỗ đàn hương, tuyết tùng và hổ phách làm chất định hương, lưu lại dư vị êm ái nhiều giờ sau khi dập nến không khói."
+    }
+  ],
+  "craftPillars": [
+    {
+      "badge": "01 · Sáp Nến Tự Nhiên",
+      "title": "100% Sáp Đậu Nành & Sáp Ong",
+      "description": "Không pha paraffin công nghiệp, giúp ngọn nến cháy sạch ở nhiệt độ thấp, ít muội than và kéo dài thời gian cháy lên đến 45 giờ cho hũ 220g."
+    },
+    {
+      "badge": "02 · Hương Liệu Chuẩn IFRA",
+      "title": "Kiểm soát tỷ lệ hương 6%–10%",
+      "description": "Tinh dầu nhập khẩu đạt chứng nhận Hiệp hội Hương liệu Quốc tế (IFRA), không chứa Phthalates, được rót ở đúng ngưỡng nhiệt để không biến tính mùi."
+    },
+    {
+      "badge": "03 · Ủ Nến 14 Ngày",
+      "title": "Khóa chặt cấu trúc phân tử",
+      "description": "Mỗi mẻ nến sau khi đổ được đóng nắp và ủ tối thiểu 14 ngày trong phòng mát để tinh thể sáp liên kết hoàn chỉnh cùng 3 tầng hương."
+    }
+  ],
+  "craftSteps": [
+    {
+      "step": "1. Ủ tinh dầu (Maceration)",
+      "spec": "30% Top : 50% Middle : 20% Base (24–48 giờ)",
+      "purpose": "Giúp phân tử hương hòa quyện đồng nhất trước khi pha vào sáp."
+    },
+    {
+      "step": "2. Gia nhiệt & Rót hương",
+      "spec": "55°C–65°C (EO) hoặc 75°C–80°C (FO)",
+      "purpose": "Ngăn thất thoát tầng hương đầu và tránh đọng dầu bề mặt."
+    },
+    {
+      "step": "3. Đổ khuôn & Định tâm bấc",
+      "spec": "Nhiệt độ phòng ổn định 22°C–24°C",
+      "purpose": "Giúp bề mặt sáp mịn phẳng, bấc cotton đứng thẳng đều nhiệt."
+    },
+    {
+      "step": "4. Ủ thành phẩm (Curing)",
+      "spec": "7–14 ngày trước khi trao tay khách",
+      "purpose": "Tối ưu hiệu suất tỏa lạnh (Cold Throw) và tỏa nóng (Hot Throw)."
+    }
+  ],
+  "decorSpaces": [
+    {
+      "badge": "Phòng khách & Bếp mở",
+      "title": "Khử mùi đồ ăn & ẩm mốc",
+      "description": "Dòng Cam Chanh & Thảo Mộc (sả chanh, bergamot, hương thảo) có tầng đầu phân tử nhẹ lan nhanh trong 15 phút, thay thế mùi nấu nướng bằng hương thơm sạch sẽ."
+    },
+    {
+      "badge": "Bàn làm việc & Đọc sách",
+      "title": "Giữ tỉnh táo & sáng tạo",
+      "description": "Vườn Sớm kết hợp cam bergamot và gỗ tuyết tùng giữ tâm trí tỉnh táo nhẹ nhàng mà không gây gắt mũi khi ngồi làm việc 2–3 giờ liên tục."
+    },
+    {
+      "badge": "Kệ trang trí & Decor",
+      "title": "Hũ thủy tinh hổ phách & khay gốm",
+      "description": "Phối cùng khay gốm men cát và đèn đốt nến giúp góc nội thất ấm áp ngay cả khi chưa châm lửa."
+    }
+  ],
+  "giftOptions": [
+    {
+      "badge": "Quà Sinh Nhật · ₫ 680.000",
+      "title": "Hũ Nến Đơn + Thiệp Tay",
+      "description": "Gợi ý mùi Ngày Dịu (hoa nhài & trà trắng) hoặc Tĩnh Tâm (gỗ đàn hương). Kèm hộp giấy mỹ thuật và hướng dẫn chăm sóc nến."
+    },
+    {
+      "badge": "Quà Tân Gia · ₫ 1.190.000",
+      "title": "Set Signature Đầy Đủ",
+      "description": "Gồm 1 nến thơm 220g tự chọn + kéo cắt bấc màu đồng + khay gốm men cát thủ công — món quà thiết thực cho ngôi nhà mới."
+    },
+    {
+      "badge": "Lễ Tết & Kỷ Niệm · ₫ 1.480.000",
+      "title": "Duo Hai Tầng Hương",
+      "description": "Kết hợp 1 hũ hương Vườn Sớm (cho ban ngày) và 1 hũ Tĩnh Tâm (cho buổi tối), đi kèm chuông chụp tắt nến không khói."
+    }
+  ],
+  "b2bPackages": [
+    {
+      "package": "Quà Sự Kiện Cưới (Wedding Favor)",
+      "minQty": "Từ 30 hũ (100g / 150g)",
+      "customization": "In tên cô dâu chú rể, ngày cưới, ruy băng theo tone tiệc.",
+      "leadTime": "7–10 ngày làm việc"
+    },
+    {
+      "package": "Quà Tri Ân Khách Hàng & Đối Tác",
+      "minQty": "Từ 20 set (220g + hộp)",
+      "customization": "In logo ép kim trên nhãn hũ & hộp mỹ thuật, thiệp thương hiệu.",
+      "leadTime": "10–14 ngày làm việc"
+    },
+    {
+      "package": "Gia Công Mùi Hương Độc Quyền",
+      "minQty": "Từ 50 hũ trở lên",
+      "customization": "Điều chế công thức 3 tầng hương riêng & thử mẫu trực tiếp tại xưởng.",
+      "leadTime": "14–21 ngày (bao gồm ủ hương)"
+    }
+  ],
+  "accessories": [
+    {
+      "badge": "₫ 320.000",
+      "title": "Kéo Cắt Bấc Thép Không Gỉ",
+      "description": "Thiết kế đầu khum hứng phần tàn bấc rơi, giữ chiều cao bấc lý tưởng 4–6mm trước mỗi lần thắp để tránh cháy khét tinh dầu."
+    },
+    {
+      "badge": "₫ 290.000",
+      "title": "Chuông Chụp & Dụng Cụ Dìm Bấc",
+      "description": "Ngắt oxy hoặc dìm đầu bấc vào bể sáp lỏng giúp tắt nến hoàn toàn không sinh khói đen, giữ trọn hậu vị của tầng hương cuối."
+    },
+    {
+      "badge": "₫ 890.000",
+      "title": "Đèn Đốt Nến Thơm Tỏa Nhiệt",
+      "description": "Làm tan bề mặt sáp bằng nhiệt bóng halogen có nút tăng giảm độ sáng, an toàn tuyệt đối cho phòng ngủ không dùng lửa trần."
+    }
+  ]
+}

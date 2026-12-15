@@ -1,0 +1,899 @@
+{
+  "common": {
+    "skipLink": "Chuyển đến nội dung chính",
+    "noscript": "Vui lòng bật JavaScript và mở trang qua máy chủ HTTP để tải nội dung từ JSON.",
+    "wordmark": "Ourénos",
+    "wordmarkAria": "Ourénos — Trang chủ",
+    "menuToggleAria": "Mở menu điều hướng",
+    "navAria": "Điều hướng chính",
+    "socialAria": "Kênh tư vấn nhanh",
+    "breadcrumbHome": "Trang chủ",
+    "socialLabels": {
+      "zalo": "Zalo",
+      "facebook": "Facebook",
+      "tiktok": "TikTok"
+    },
+    "nav": [
+      {
+        "page": "home",
+        "href": "index.html",
+        "label": "Trang chủ"
+      },
+      {
+        "page": "products",
+        "href": "san-pham.html",
+        "label": "Sản phẩm"
+      },
+      {
+        "page": "sleep",
+        "href": "nen-thu-gian-phong-ngu.html",
+        "label": "Nhu cầu"
+      },
+      {
+        "page": "gifts",
+        "href": "set-qua-tang-nen-thom.html",
+        "label": "Quà tặng"
+      },
+      {
+        "page": "guide",
+        "href": "huong-dan-su-dung-nen-thom.html",
+        "label": "Cẩm nang"
+      },
+      {
+        "page": "about",
+        "href": "ve-chung-toi.html",
+        "label": "Về chúng tôi"
+      }
+    ],
+    "announcement": {
+      "text": "Tư vấn chọn mùi hương 1:1 & đặt nến quà tặng qua Facebook, Zalo, TikTok",
+      "linkLabel": "Kết nối studio ↗",
+      "linkHref": "lien-he.html"
+    },
+    "consultBanner": {
+      "eyebrow": "Tư vấn & đặt nến trực tiếp",
+      "heading": "Chưa biết mùi nào hợp với căn phòng của bạn?",
+      "lead": "Nhắn tin trực tiếp với đội ngũ Ourénos qua Facebook, Zalo hoặc TikTok để được tư vấn mùi hương theo diện tích phòng và nhu cầu quà tặng — hoàn toàn không cần tạo tài khoản hay thanh toán trên web.",
+      "buttons": [
+        {
+          "channel": "zalo",
+          "label": "Nhắn Zalo tư vấn ↗",
+          "class": "social-btn--zalo"
+        },
+        {
+          "channel": "facebook",
+          "label": "Inbox Facebook ↗",
+          "class": "social-btn--facebook"
+        },
+        {
+          "channel": "tiktok",
+          "label": "Xem TikTok Studio ↗",
+          "class": "social-btn--tiktok"
+        }
+      ]
+    },
+    "footer": {
+      "description": "Nến thơm thủ công từ sáp đậu nành thực vật & tinh dầu chuẩn IFRA. Đặt hàng và tư vấn trực tiếp qua mạng xã hội.",
+      "columns": [
+        {
+          "title": "Sản phẩm & Mùi hương",
+          "links": [
+            {
+              "href": "san-pham.html",
+              "label": "Tất cả sản phẩm"
+            },
+            {
+              "href": "nen-thom-huong-go.html",
+              "label": "Nến thơm hương gỗ"
+            },
+            {
+              "href": "nen-thom-huong-hoa-tra.html",
+              "label": "Nến thơm hoa & trà"
+            },
+            {
+              "href": "nen-thom-cam-chanh-thao-moc.html",
+              "label": "Cam chanh & thảo mộc"
+            },
+            {
+              "href": "set-qua-nen-thom-signature.html",
+              "label": "Set quà Signature"
+            },
+            {
+              "href": "phu-kien-nen-thom.html",
+              "label": "Phụ kiện chăm sóc nến"
+            }
+          ]
+        },
+        {
+          "title": "Nhu cầu & Cẩm nang",
+          "links": [
+            {
+              "href": "nen-thu-gian-phong-ngu.html",
+              "label": "Nến thư giãn phòng ngủ"
+            },
+            {
+              "href": "nen-khu-mui-decor.html",
+              "label": "Khử mùi & decor phòng"
+            },
+            {
+              "href": "set-qua-tang-nen-thom.html",
+              "label": "Set quà tặng cá nhân"
+            },
+            {
+              "href": "qua-tang-doanh-nghiep.html",
+              "label": "Quà tặng doanh nghiệp"
+            },
+            {
+              "href": "huong-dan-su-dung-nen-thom.html",
+              "label": "Hướng dẫn đốt nến đúng cách"
+            },
+            {
+              "href": "kien-thuc-sap-nen-va-mui-huong.html",
+              "label": "Kiến thức sáp & tầng hương"
+            }
+          ]
+        },
+        {
+          "title": "Thương hiệu & Kết nối",
+          "links": [
+            {
+              "href": "ve-chung-toi.html",
+              "label": "Về Ourénos & E-E-A-T"
+            },
+            {
+              "href": "lien-he.html",
+              "label": "Liên hệ & Địa chỉ studio"
+            },
+            {
+              "href": "chinh-sach.html",
+              "label": "Chính sách đổi trả & bảo mật"
+            },
+            {
+              "channel": "zalo",
+              "label": "Zalo Official ↗"
+            },
+            {
+              "channel": "facebook",
+              "label": "Facebook Fanpage ↗"
+            },
+            {
+              "channel": "tiktok",
+              "label": "TikTok Studio ↗"
+            }
+          ]
+        }
+      ],
+      "copyrightPrefix": "© 2026",
+      "bottomNote": "Tư vấn & đặt nến trực tiếp qua Facebook · Zalo · TikTok"
+    },
+    "productLabels": {
+      "detailLink": "Chi tiết ↗",
+      "viewDetailBtn": "Xem chi tiết nến ↗",
+      "notesTitle": "Cấu trúc & Thành phần chi tiết",
+      "weightLabel": "Khối lượng:",
+      "burnLabel": "Thời gian:",
+      "cureLabel": "Ủ hương:",
+      "ratingSuffix": "đánh giá thực tế",
+      "ctaEyebrow": "Đặt nến & tư vấn trực tiếp (Không thanh toán trên web)",
+      "ctaPrefix": "Nhắn tên mùi",
+      "ctaSuffix": "qua kênh bạn thuận tiện — studio xác nhận tồn kho và gửi hình thực tế trước khi giao.",
+      "ctaZalo": "Đặt qua Zalo ↗",
+      "ctaFacebook": "Inbox Facebook ↗",
+      "ctaTikTok": "Xem TikTok ↗",
+      "reviewEyebrow": "Cảm nhận khách hàng Ourénos"
+    }
+  },
+  "pages": {
+    "home": {
+      "navGroup": "home",
+      "title": "Nến Thơm Cao Cấp & Thủ Công Tự Nhiên | Ourénos",
+      "description": "Ourénos chế tác nến thơm cao cấp từ sáp đậu nành thực vật và tinh dầu chuẩn IFRA. Khám phá 3 tầng hương ấm áp và tư vấn qua Facebook, Zalo, TikTok.",
+      "hero": {
+        "eyebrow": "Nến Thơm Thủ Công · Chế Tác Từ 2020",
+        "titleHtml": "Ánh sáng ấm cho<br>những <em>khoảnh khắc chậm</em>",
+        "lead": "Nến thơm cao cấp từ sáp đậu nành thực vật và tinh dầu đạt chuẩn IFRA. Thắp lên một tầng hương dịu nhẹ để căn phòng trở về trạng thái bình yên nhất.",
+        "primaryLabel": "Khám phá bộ sưu tập ↗",
+        "primaryHref": "san-pham.html",
+        "secondaryLabel": "Tư vấn chọn mùi qua Zalo",
+        "pill": "100% Sáp Đậu Nành · Tinh Dầu IFRA",
+        "note": "Đổ thủ công tại Việt Nam · Ủ hương 14 ngày",
+        "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Hũ nến thơm thủ công Ourénos thắp sáng trong không gian ấm áp tông nâu trầm",
+        "captionTitle": "Signature Collection",
+        "captionSub": "Sáp đậu nành thực vật · Đổ thủ công"
+      },
+      "intro": {
+        "eyebrow": "Một khoảng lặng nhỏ mỗi ngày",
+        "copyHtml": "Chúng tôi tin rằng, đôi khi điều ta cần nhất chỉ là <em>một ngọn nến lành để chậm lại.</em>",
+        "linkLabel": "Tìm mùi hương theo nhu cầu của bạn ↗",
+        "linkHref": "nen-thu-gian-phong-ngu.html"
+      },
+      "featured": {
+        "eyebrow": "Được chế tác để ở lại",
+        "headingHtml": "Những mùi hương <em>được yêu mến</em>",
+        "linkLabel": "Xem tất cả sản phẩm ↗",
+        "linkHref": "san-pham.html"
+      },
+      "story": {
+        "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Quy trình đổ nến thơm thủ công tại xưởng Ourénos",
+        "eyebrow": "Chậm rãi từ nguyên liệu đầu tiên",
+        "headingHtml": "Một ngọn nến.<br><em>Rất nhiều điều lành.</em>",
+        "lead": "Từng hũ nến Ourénos được đổ tay bằng sáp đậu nành thực vật không paraffin, kết hợp tinh dầu đạt chứng nhận an toàn IFRA và ủ hương 14 ngày để tỏa mùi êm dịu từ lớp sáp đầu tiên.",
+        "linkLabel": "Tìm hiểu quy trình chế tác & chứng chỉ IFRA ↗",
+        "linkHref": "ve-chung-toi.html"
+      },
+      "pyramidSection": {
+        "eyebrow": "Kiến trúc mùi hương chuẩn mực",
+        "headingHtml": "Tháp hương <em>3 tầng cân bằng</em>",
+        "linkLabel": "Đọc kiến thức sáp nến & mùi hương ↗",
+        "linkHref": "kien-thuc-sap-nen-va-mui-huong.html"
+      },
+      "occasionsSection": {
+        "eyebrow": "Chọn nến theo nhịp sống",
+        "headingHtml": "Bạn muốn căn phòng <em>mang cảm giác nào?</em>",
+        "linkLabel": "Xem trang khử mùi & decor ↗",
+        "linkHref": "nen-khu-mui-decor.html",
+        "items": [
+          {
+            "href": "nen-thu-gian-phong-ngu.html",
+            "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=85",
+            "alt": "Nến thơm thư giãn phòng ngủ giúp dễ ngủ",
+            "eyebrow": "01 / PHÒNG NGỦ & THƯ GIÃN",
+            "titleHtml": "Thả lỏng<br>cuối ngày",
+            "cta": "Xem gợi ý ↗"
+          },
+          {
+            "href": "nen-khu-mui-decor.html",
+            "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85",
+            "alt": "Nến thơm khử mùi và trang trí bàn làm việc",
+            "eyebrow": "02 / KHỬ MÙI & DECOR",
+            "titleHtml": "Trong trẻo<br>không gian sống",
+            "cta": "Xem gợi ý ↗"
+          },
+          {
+            "href": "set-qua-tang-nen-thom.html",
+            "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=85",
+            "alt": "Hộp quà tặng nến thơm sinh nhật và tân gia",
+            "eyebrow": "03 / QUÀ TẶNG & DOANH NGHIỆP",
+            "titleHtml": "Trao gửi<br>điều dịu dàng",
+            "cta": "Xem bộ quà ↗"
+          }
+        ]
+      }
+    },
+    "products": {
+      "navGroup": "products",
+      "title": "Danh Mục Nến Thơm Cao Cấp & Phụ Kiện Chăm Sóc Nến | Ourénos",
+      "description": "Khám phá danh mục nến thơm cao cấp Ourénos: hương gỗ trầm, hoa trà, cam chanh thảo mộc, set quà tặng và phụ kiện. Đặt tư vấn qua Facebook, Zalo, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Danh mục sản phẩm"
+        }
+      ],
+      "announcement": {
+        "text": "Lọc nhanh theo nhóm hương · Tư vấn & đặt nến trực tiếp qua Facebook, Zalo, TikTok",
+        "linkLabel": "Liên hệ ↗",
+        "linkHref": "lien-he.html"
+      },
+      "hero": {
+        "eyebrow": "Bộ sưu tập Ourénos · 2026",
+        "titleHtml": "Danh mục nến thơm<br><em>& phụ kiện thủ công</em>",
+        "lead": "Từng sản phẩm được chia theo nhóm hương, dung tích 220g và phụ kiện chăm sóc nến. Nhấp xem chi tiết tháp hương 3 tầng hoặc nhắn trực tiếp Facebook, Zalo, TikTok để đặt.",
+        "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Bộ sưu tập nến thơm cao cấp Ourénos sáp đậu nành"
+      },
+      "toolbar": {
+        "eyebrow": "Lọc theo nhóm hương & dòng sản phẩm",
+        "heading": "Tất cả sản phẩm",
+        "filterAria": "Bộ lọc sản phẩm nến thơm",
+        "filters": [
+          {
+            "key": "all",
+            "label": "Tất cả"
+          },
+          {
+            "key": "go",
+            "label": "Hương Gỗ"
+          },
+          {
+            "key": "hoa-tra",
+            "label": "Hoa & Trà"
+          },
+          {
+            "key": "cam-thao-moc",
+            "label": "Cam & Thảo Mộc"
+          },
+          {
+            "key": "qua-tang",
+            "label": "Set Quà"
+          },
+          {
+            "key": "phu-kien",
+            "label": "Phụ Kiện"
+          }
+        ]
+      }
+    },
+    "about": {
+      "navGroup": "about",
+      "title": "Về Chúng Tôi & Quy Trình Nến Thơm Thủ Công | Ourénos",
+      "description": "Khám phá quy trình làm nến thơm thủ công tại Ourénos: sáp đậu nành thực vật an toàn, tinh dầu đạt chuẩn IFRA và thời gian ủ hương 14 ngày.",
+      "breadcrumbs": [
+        {
+          "label": "Về chúng tôi"
+        }
+      ],
+      "announcement": {
+        "text": "Minh bạch nguyên liệu: 100% sáp đậu nành thực vật & tinh dầu chuẩn IFRA",
+        "linkLabel": "Xem bộ sưu tập ↗",
+        "linkHref": "san-pham.html"
+      },
+      "hero": {
+        "eyebrow": "E-E-A-T · Nghệ nhân chế tác & Nguồn gốc nguyên liệu",
+        "titleHtml": "Quy trình làm nến thơm thủ công <em>chậm rãi & minh bạch</em>",
+        "lead": "Từ năm 2020, xưởng chế tác Ourénos tại Thảo Điền giữ nguyên triết lý: không chạy theo số lượng, chỉ sử dụng sáp thực vật sạch và tinh dầu đạt chuẩn quốc tế IFRA.",
+        "pill": "Không Paraffin · Không Phthalates · Bấc Cotton Không Chì",
+        "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Nghệ nhân Ourénos kiểm tra quy trình đổ nến thủ công trong xưởng"
+      },
+      "pillarsSection": {
+        "eyebrow": "Tiêu chuẩn an toàn & kỹ thuật",
+        "headingHtml": "Ba cam kết <em>không thỏa hiệp</em>"
+      },
+      "stepsSection": {
+        "eyebrow": "Quy trình đổ nến 4 bước tại xưởng",
+        "heading": "Từ công thức phối hương đến hũ nến hoàn thiện",
+        "headers": [
+          "Công đoạn",
+          "Thông số kỹ thuật",
+          "Mục đích chất lượng"
+        ]
+      },
+      "consultOverride": {
+        "eyebrow": "Kết nối trực tiếp với xưởng",
+        "heading": "Muốn xem video đổ nến thực tế hoặc đặt làm mùi riêng?",
+        "lead": "Nhắn trực tiếp cho đội ngũ nghệ nhân Ourénos qua Facebook, Zalo hoặc TikTok."
+      }
+    },
+    "contact": {
+      "navGroup": "about",
+      "title": "Liên Hệ Studio & Cửa Hàng Nến Thơm Thủ Công | Ourénos",
+      "description": "Địa chỉ xưởng và cửa hàng nến thơm Ourénos tại Thảo Điền, TP. Thủ Đức. Tư vấn chọn mùi hương, đặt quà tặng qua Facebook, Zalo và TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Liên hệ"
+        }
+      ],
+      "announcement": {
+        "text": "Ghé thử mùi trực tiếp tại Thảo Điền hoặc nhắn Zalo tư vấn 1:1",
+        "linkLabel": "Xem mùi hương ↗",
+        "linkHref": "san-pham.html"
+      },
+      "hero": {
+        "eyebrow": "Cửa hàng & Xưởng nến thơm",
+        "titleHtml": "Ghé xưởng thử mùi,<br>hoặc <em>nhắn tin cùng Ourénos</em>",
+        "lead": "Website hiện chỉ giới thiệu mùi hương và không thực hiện giao dịch thanh toán tự động. Mọi yêu cầu tư vấn và đặt nến đều được phản hồi nhanh chóng qua Zalo, Facebook và TikTok."
+      },
+      "cards": {
+        "studioBadge": "01 · Studio & Thử Mùi",
+        "studioTitle": "Địa chỉ cửa hàng",
+        "hoursLabel": "Giờ mở cửa:",
+        "phoneLabel": "Hotline / Zalo:",
+        "emailLabel": "Email:",
+        "mapsLabel": "Mở chỉ đường Google Maps ↗",
+        "socialBadge": "02 · Kênh Đặt Nến Nhanh",
+        "socialTitle": "Facebook · Zalo · TikTok",
+        "socialDesc": "Gửi tên mùi hương hoặc diện tích căn phòng của bạn để nghệ nhân gợi ý hũ nến phù hợp và báo thời gian giao nhận chi tiết.",
+        "b2bBadge": "03 · Quà Tặng Doanh Nghiệp",
+        "b2bTitle": "Đặt gia công & In logo",
+        "b2bDesc": "Nhận thiết kế mùi hương riêng, in ấn hộp quà và thiệp chúc cho sự kiện cưới, tân gia và doanh nghiệp từ 20 set trở lên.",
+        "b2bLinkLabel": "Xem gói quà tặng B2B ↗",
+        "b2bLinkHref": "qua-tang-doanh-nghiep.html"
+      }
+    },
+    "sleep": {
+      "navGroup": "sleep",
+      "title": "Nến Thơm Phòng Ngủ Thư Giãn, Dễ Ngủ & Giảm Stress | Ourénos",
+      "description": "Gợi ý nến thơm phòng ngủ dễ ngủ, giảm stress từ gỗ đàn hương, trà trắng và hoa nhài. Sáp đậu nành an toàn không khói, tư vấn qua Zalo, Facebook, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Nến thơm phòng ngủ"
+        }
+      ],
+      "announcement": {
+        "text": "Chọn mùi hương theo phòng · Sáp đậu nành lành tính cho giấc ngủ sâu",
+        "linkLabel": "Xem danh mục ↗",
+        "linkHref": "san-pham.html"
+      },
+      "hero": {
+        "eyebrow": "Nhu cầu 01 · Thư giãn & Giấc ngủ",
+        "titleHtml": "Nến thơm phòng ngủ<br><em>dịu êm cho giấc ngủ sâu</em>",
+        "lead": "Tạm gác lại nhịp sống vội vã cuối ngày với những nốt hương ấm áp từ gỗ đàn hương, trà trắng và hoa nhài — giúp hạ nhịp thở, giảm stress trước khi đi ngủ.",
+        "primaryLabel": "Xem gợi ý mùi dễ ngủ ↓",
+        "primaryHref": "#goi-y-phong-ngu",
+        "secondaryLabel": "Nhắn Zalo chọn mùi",
+        "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Nến thơm phòng ngủ ánh sáng vàng ấm giúp thư giãn giảm stress"
+      },
+      "listSection": {
+        "eyebrow": "Lựa chọn cho phòng ngủ 12–25m²",
+        "headingHtml": "Những nốt hương <em>an thần & thư thái</em>",
+        "linkLabel": "Xem nhu cầu khử mùi & decor ↗",
+        "linkHref": "nen-khu-mui-decor.html"
+      },
+      "tipSection": {
+        "eyebrow": "Mẹo an toàn trong phòng ngủ",
+        "heading": "Cách đốt nến phòng ngủ chuẩn kỹ thuật không khói",
+        "bodyHtml": "Hãy thắp nến trước khi ngủ khoảng 60 phút để tầng giữa và tầng cuối lan tỏa đều, sau đó sử dụng <a href=\"phu-kien-nen-thom.html\" style=\"text-decoration: underline;\">dụng cụ dìm bấc hoặc chuông chụp tắt nến</a> trước khi lên giường. Tuyệt đối không thổi tắt bằng miệng để tránh mùi khói làm mất dư vị êm dịu.",
+        "linkLabel": "Đọc cẩm nang đốt nến an toàn ↗",
+        "linkHref": "huong-dan-su-dung-nen-thom.html"
+      }
+    },
+    "decor": {
+      "navGroup": "sleep",
+      "title": "Nến Thơm Khử Mùi Phòng, Trang Trí Phòng Khách & Bàn Làm Việc | Ourénos",
+      "description": "Nến thơm khử mùi phòng hiệu quả và trang trí phòng khách, bàn làm việc với hương sả chanh, cam bergamot và thảo mộc tươi. Tư vấn trực tiếp Zalo, Facebook, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Nến thơm khử mùi & decor"
+        }
+      ],
+      "announcement": {
+        "text": "Làm mới không khí phòng khách & bàn làm việc không hóa chất xịt phòng",
+        "linkLabel": "Xem danh mục ↗",
+        "linkHref": "san-pham.html"
+      },
+      "hero": {
+        "eyebrow": "Nhu cầu 02 · Khử mùi & Bài trí không gian",
+        "titleHtml": "Nến thơm khử mùi phòng<br><em>& điểm nhấn decor tinh giản</em>",
+        "lead": "Tối ưu cho phòng khách, bếp mở và bàn làm việc. Nốt hương cam chanh, sả chanh và gỗ tuyết tùng giúp trung hòa mùi ẩm mốc, đồ ăn, đồng thời tăng sự tập trung.",
+        "primaryLabel": "Khám phá dòng Cam Thảo Mộc ↗",
+        "primaryHref": "nen-thom-cam-chanh-thao-moc.html",
+        "secondaryLabel": "Tư vấn qua Facebook",
+        "secondaryChannel": "facebook",
+        "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Nến thơm trang trí bàn làm việc và phòng khách tối giản"
+      },
+      "spacesSection": {
+        "eyebrow": "Ứng dụng theo từng khu vực",
+        "headingHtml": "Mùi hương chuẩn xác cho <em>từng góc nhà</em>"
+      },
+      "ctaBox": {
+        "eyebrow": "Cần gợi ý theo diện tích phòng (15m², 30m², 45m²)?",
+        "note": "Nhắn diện tích phòng khách hoặc bàn làm việc cho Ourénos — chúng tôi tư vấn số lượng hũ và mùi hương tỏa đều nhất qua Facebook, Zalo hoặc TikTok."
+      }
+    },
+    "gifts": {
+      "navGroup": "gifts",
+      "title": "Set Quà Tặng Nến Thơm Sinh Nhật & Quà Tân Gia Ý Nghĩa | Ourénos",
+      "description": "Hộp quà nến thơm sinh nhật, quà tặng tân gia sang trọng gồm nến 220g, phụ kiện chăm sóc nến và thiệp viết tay. Đặt tư vấn và khắc thiệp qua Zalo, Facebook, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Set quà tặng nến thơm"
+        }
+      ],
+      "announcement": {
+        "text": "Miễn phí gói quà thủ công & viết thiệp tay theo lời nhắn của bạn",
+        "linkLabel": "Xem Set Signature ↗",
+        "linkHref": "set-qua-nen-thom-signature.html"
+      },
+      "hero": {
+        "eyebrow": "Nhu cầu 03 · Quà tặng cá nhân & Dịp lễ",
+        "titleHtml": "Set quà tặng nến thơm<br><em>tinh tế cho mọi dịp thương</em>",
+        "lead": "Dù là hộp quà nến thơm sinh nhật, kỷ niệm hay quà tặng tân gia ý nghĩa — mỗi hộp quà đều được đóng gói chỉn chu với giấy mỹ thuật, ruy băng lụa và thiệp viết tay miễn phí.",
+        "primaryLabel": "Xem Set Signature ↗",
+        "primaryHref": "set-qua-nen-thom-signature.html",
+        "secondaryLabel": "Đặt hộp quà qua Zalo",
+        "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Hộp quà tặng nến thơm sinh nhật và tân gia gói thủ công Ourénos"
+      },
+      "optionsSection": {
+        "eyebrow": "Gợi ý chọn hộp quà",
+        "headingHtml": "Mỗi dịp tặng là <em>một lời chúc ấm</em>",
+        "linkLabel": "Bạn đặt quà doanh nghiệp? ↗",
+        "linkHref": "qua-tang-doanh-nghiep.html"
+      },
+      "ctaBox": {
+        "eyebrow": "Đặt gói quà & gửi lời nhắn viết tay",
+        "note": "Nhắn cho Ourénos biết dịp tặng, sở thích người nhận và nội dung thiệp qua Facebook, Zalo hoặc TikTok — chúng tôi chuẩn bị hộp quà và giao tận tay."
+      }
+    },
+    "b2b": {
+      "navGroup": "gifts",
+      "title": "Nến Thơm Quà Tặng Doanh Nghiệp, In Logo & Sự Kiện Cưới | Ourénos",
+      "description": "Gia công nến thơm in logo, nến thơm quà tặng doanh nghiệp, tri ân đối tác và sự kiện cưới từ 20 set. Báo giá & thiết kế mẫu nhanh qua Zalo, Facebook.",
+      "breadcrumbs": [
+        {
+          "label": "Quà tặng doanh nghiệp"
+        }
+      ],
+      "announcement": {
+        "text": "Nhận gia công nến thơm in logo doanh nghiệp & quà cưới từ 20 hũ",
+        "linkLabel": "Yêu cầu báo giá ↗",
+        "linkHref": "lien-he.html"
+      },
+      "hero": {
+        "eyebrow": "B2B & Sự Kiện · Gia công theo yêu cầu",
+        "titleHtml": "Nến thơm quà tặng doanh nghiệp<br><em>& sự kiện cưới thiết kế riêng</em>",
+        "lead": "Thiết kế nhãn hũ nến in logo thương hiệu, tùy biến tầng hương theo bộ nhận diện doanh nghiệp hoặc tiệc cưới thân mật. Sản xuất trực tiếp tại xưởng Thảo Điền.",
+        "primaryLabel": "Nhận báo giá B2B qua Zalo ↗",
+        "primaryChannel": "zalo",
+        "secondaryLabel": "Xem hồ sơ mẫu qua Facebook",
+        "secondaryChannel": "facebook",
+        "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Gia công nến thơm quà tặng doanh nghiệp in logo Ourénos"
+      },
+      "tableSection": {
+        "eyebrow": "Quy mô sản xuất & Tùy biến",
+        "headingHtml": "Gói giải pháp cho <em>doanh nghiệp & wedding</em>",
+        "headers": [
+          "Gói đơn hàng",
+          "Số lượng tối thiểu",
+          "Hạng mục tùy biến",
+          "Thời gian hoàn thiện"
+        ]
+      },
+      "ctaBox": {
+        "eyebrow": "Trao đổi trực tiếp cùng bộ phận B2B Ourénos",
+        "note": "Gửi logo hoặc ngân sách dự kiến qua Zalo / Facebook để nhận bộ ảnh mockup hộp quà và bảng chiết khấu theo số lượng trong vòng 30 phút."
+      }
+    },
+    "wood": {
+      "navGroup": "products",
+      "title": "Nến Thơm Hương Gỗ Trầm, Đàn Hương & Tuyết Tùng | Ourénos",
+      "description": "Nến thơm mùi gỗ trầm, gỗ đàn hương và tuyết tùng Tĩnh Tâm & Mưa Trên Hiên. Sáp đậu nành tự nhiên, đốt 45 giờ, đặt tư vấn qua Facebook, Zalo, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Sản phẩm",
+          "href": "san-pham.html"
+        },
+        {
+          "label": "Nến thơm hương gỗ"
+        }
+      ],
+      "announcement": {
+        "text": "Dòng hương gỗ ấm áp · Đặt tư vấn & giao nhanh qua Zalo, Facebook, TikTok",
+        "linkLabel": "Liên hệ ↗",
+        "linkHref": "lien-he.html"
+      }
+    },
+    "floral": {
+      "navGroup": "products",
+      "title": "Nến Thơm Trà Trắng, Hoa Nhài & Hoa Hồng Pháp | Ourénos",
+      "description": "Nến thơm trà trắng, hoa nhài và hoa hồng Pháp dòng Ngày Dịu từ Ourénos. Thanh khiết, thư thái cho phòng ngủ và làm quà tặng. Đặt tư vấn qua Zalo, Facebook, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Sản phẩm",
+          "href": "san-pham.html"
+        },
+        {
+          "label": "Nến thơm hương hoa & trà"
+        }
+      ],
+      "announcement": {
+        "text": "Dòng hương hoa & trà thanh khiết · Tư vấn 1:1 qua Zalo, Facebook, TikTok",
+        "linkLabel": "Liên hệ ↗",
+        "linkHref": "lien-he.html"
+      }
+    },
+    "citrus": {
+      "navGroup": "products",
+      "title": "Nến Thơm Sả Chanh, Cam Quế & Thảo Mộc Tươi | Ourénos",
+      "description": "Nến thơm sả chanh, cam bergamot và thảo mộc tươi Vườn Sớm từ Ourénos. Làm sạch mùi phòng, giải tỏa năng lượng. Tư vấn đặt nến qua Facebook, Zalo, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Sản phẩm",
+          "href": "san-pham.html"
+        },
+        {
+          "label": "Nến thơm cam chanh & thảo mộc"
+        }
+      ],
+      "announcement": {
+        "text": "Dòng hương cam chanh & thảo mộc tươi · Đặt tư vấn qua Zalo, Facebook, TikTok",
+        "linkLabel": "Xem gợi ý khử mùi ↗",
+        "linkHref": "nen-khu-mui-decor.html"
+      }
+    },
+    "signature": {
+      "navGroup": "products",
+      "title": "Set Nến Thơm Kèm Phụ Kiện & Combo Quà Tặng Cao Cấp | Ourénos",
+      "description": "Set nến thơm kèm phụ kiện Signature: nến 220g tự chọn mùi, kéo cắt bấc thép không gỉ, khay gốm thủ công và thiệp viết tay. Đặt qua Facebook, Zalo, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Sản phẩm",
+          "href": "san-pham.html"
+        },
+        {
+          "label": "Set quà Signature"
+        }
+      ],
+      "announcement": {
+        "text": "Combo quà tặng trọn gói kèm phụ kiện · Viết thiệp tay miễn phí",
+        "linkLabel": "Xem gợi ý tặng quà ↗",
+        "linkHref": "set-qua-tang-nen-thom.html"
+      }
+    },
+    "accessories": {
+      "navGroup": "products",
+      "title": "Đèn Đốt Nến Thơm, Kéo Cắt Bấc & Chuông Chụp Tắt Nến | Ourénos",
+      "description": "Phụ kiện chăm sóc nến thơm chuyên dụng: đèn đốt nến thơm, kéo cắt bấc 5mm, chuông chụp tắt nến không khói và khay gốm. Tư vấn đặt qua Facebook, Zalo, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Sản phẩm",
+          "href": "san-pham.html"
+        },
+        {
+          "label": "Phụ kiện chăm sóc nến"
+        }
+      ],
+      "announcement": {
+        "text": "Phụ kiện giúp nến cháy phẳng & dập lửa không khói · Tư vấn Zalo, Facebook, TikTok",
+        "linkLabel": "Cách dùng chuẩn ↗",
+        "linkHref": "huong-dan-su-dung-nen-thom.html"
+      },
+      "hero": {
+        "eyebrow": "Cross-sell · Dụng cụ chuyên dụng",
+        "titleHtml": "Phụ kiện chăm sóc nến:<br><em>đèn đốt, kéo cắt bấc & chuông chụp</em>",
+        "lead": "Để giữ ngọn lửa ổn định và không làm khói đen phá hủy tầng hương cuối, hãy kết hợp nến thơm cùng kéo tỉa bấc 4–6mm, chuông chụp tắt nến hoặc đèn đốt nến điều chỉnh độ sáng.",
+        "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85",
+        "imageAlt": "Đèn đốt nến thơm và bộ kéo cắt bấc chuông chụp tắt nến"
+      },
+      "ctaBox": {
+        "eyebrow": "Đặt phụ kiện lẻ hoặc ghép cùng hũ nến",
+        "note": "Nhắn Zalo, Facebook hoặc TikTok để kiểm tra mẫu đèn đốt nến và bộ phụ kiện đang có sẵn tại studio."
+      }
+    },
+    "guide": {
+      "navGroup": "guide",
+      "title": "Cách Đốt Nến Thơm Đúng Cách, Cắt Bấc & Xử Lý Lõm Sáp | Ourénos",
+      "description": "Cẩm nang cách đốt nến thơm đúng cách: thiết lập bể sáp lần đầu, cắt bấc 4-6mm, xử lý nến thơm bị lõm bề mặt và dập lửa không khói. Tư vấn thêm qua Zalo, Facebook.",
+      "breadcrumbs": [
+        {
+          "label": "Hướng dẫn sử dụng nến thơm"
+        }
+      ],
+      "announcement": {
+        "text": "Pillar Content · Hướng dẫn sử dụng & chăm sóc nến thơm an toàn",
+        "linkLabel": "Đọc kiến thức sáp nến ↗",
+        "linkHref": "kien-thuc-sap-nen-va-mui-huong.html"
+      },
+      "hero": {
+        "eyebrow": "Cẩm nang kỹ thuật · Chăm sóc nến thơm",
+        "titleHtml": "Cách đốt nến thơm đúng cách<br><em>để cháy phẳng & giữ trọn tầng hương</em>",
+        "lead": "Áp dụng đúng 4 quy chuẩn vận hành giúp hũ nến 220g cháy đủ 45 giờ, không bị lõm bề mặt và không sinh khói đen khi tắt nến."
+      },
+      "tocTitle": "Mục lục bài viết",
+      "sections": [
+        {
+          "id": "lan-dot-dau",
+          "eyebrow": "Quy chuẩn 01",
+          "heading": "1. Thiết lập bể sáp (Memory Ring) ở lần đốt đầu tiên",
+          "paragraphsHtml": [
+            "Sáp đậu nành có \"trí nhớ\" nhiệt học. Trong lần thắp đầu tiên, bạn bắt buộc đốt liên tục từ <strong>1 đến 2 giờ</strong> (tối đa không quá 4 giờ) cho đến khi lớp sáp lỏng trên bề mặt tan đều chạm sát thành hũ thủy tinh. Việc này tối ưu hóa diện tích bay hơi cho tầng hương giữa và tầng hương cuối trong suốt vòng đời hũ nến."
+          ]
+        },
+        {
+          "id": "cat-bac",
+          "eyebrow": "Quy chuẩn 02",
+          "heading": "2. Cách cắt bấc nến còn 4mm – 6mm trước mỗi lần thắp",
+          "paragraphsHtml": [
+            "Trước khi châm lửa, luôn dùng <a href=\"phu-kien-nen-thom.html\" style=\"text-decoration: underline;\">kéo cắt bấc chuyên dụng</a> tỉa phần đầu bấc đã cháy đen còn khoảng <strong>4mm – 6mm</strong>. Nếu để bấc quá dài, ngọn lửa lớn sẽ làm cháy khét tinh dầu, phá hủy cấu trúc tầng hương đầu và tạo khói đen bám thành ly."
+          ]
+        },
+        {
+          "id": "xu-ly-lom",
+          "eyebrow": "Quy chuẩn 03",
+          "heading": "3. Cách xử lý nến thơm bị lõm bề mặt (Tunneling)",
+          "paragraphsHtml": [
+            "Nếu lỡ thổi tắt nến quá sớm khiến sáp bị lõm thành giếng ở giữa, bạn có thể khắc phục bằng hai cách đơn giản:"
+          ],
+          "bulletsHtml": [
+            "<strong>Cách 1 (Giấy bạc giữ nhiệt):</strong> Quấn một dải giấy bạc quanh miệng hũ nến, gập nhẹ mép vào trong (chừa lỗ tròn ở giữa cho ngọn lửa thở) và đốt trong 1–2 giờ để nhiệt lượng phản xạ làm tan đều phần sáp viền.",
+            "<strong>Cách 2 (Đèn đốt nến thơm):</strong> Đặt hũ nến dưới <a href=\"phu-kien-nen-thom.html\" style=\"text-decoration: underline;\">đèn đốt nến tỏa nhiệt</a> khoảng 45 phút để toàn bộ bề mặt sáp tan phẳng trở lại."
+          ]
+        },
+        {
+          "id": "dap-lua",
+          "eyebrow": "Quy chuẩn 04",
+          "heading": "4. Kỹ thuật dập lửa không khói bảo toàn tầng hương cuối",
+          "paragraphsHtml": [
+            "Tuyệt đối không thổi tắt nến bằng miệng vì luồng khói đen sẽ làm ô nhiễm khứu giác, triệt tiêu hoàn toàn dư vị dịu nhẹ của tầng hương cuối. Hãy dùng <strong>dụng cụ dìm bấc (Wick Dipper)</strong> nhúng nhẹ đầu bấc vào bể sáp lỏng rồi dựng thẳng lại ngay, hoặc dùng <strong>chuông chụp tắt nến (Candle Snuffer)</strong> để ngắt oxy không sinh khói."
+          ]
+        }
+      ],
+      "faqSection": {
+        "id": "faq",
+        "eyebrow": "Giải đáp thắc mắc",
+        "heading": "5. Câu hỏi thường gặp khi dùng nến thơm",
+        "items": [
+          {
+            "open": true,
+            "q": "Nến Ourénos 220g đốt được khoảng bao nhiêu giờ?",
+            "aHtml": "Khi cắt bấc đều đặn 4–6mm và đốt mỗi lần 2–3 giờ nơi kín gió, hũ 220g sáp đậu nành cháy ổn định khoảng 45 giờ."
+          },
+          {
+            "open": false,
+            "q": "Khi nào nên ngừng đốt hũ nến?",
+            "aHtml": "Ngừng sử dụng khi lượng sáp dưới đáy ly chỉ còn khoảng 1cm để tránh nhiệt lượng làm nứt thủy tinh hoặc làm cháy đế bấc."
+          },
+          {
+            "open": false,
+            "q": "Tôi muốn hỏi thêm về cách chọn mùi theo mùa mưa hoặc mùa lạnh?",
+            "aHtml": "Mùa mưa nên ưu tiên dòng khử ẩm tươi mát như <a href=\"nen-thom-cam-chanh-thao-moc.html\" style=\"text-decoration: underline;\">Vườn Sớm</a> hoặc <a href=\"nen-thom-huong-go.html#mua-tren-hien\" style=\"text-decoration: underline;\">Mưa Trên Hiên</a>; mùa lạnh ưu tiên hương gỗ đàn hương <a href=\"nen-thom-huong-go.html\" style=\"text-decoration: underline;\">Tĩnh Tâm</a>."
+          }
+        ]
+      },
+      "consultOverride": {
+        "eyebrow": "Cần hướng dẫn trực quan qua video?",
+        "heading": "Xem mẹo chăm sóc nến trên TikTok hoặc hỏi trực tiếp qua Zalo, Facebook",
+        "lead": "Đội ngũ Ourénos sẵn sàng giải đáp cách cắt bấc, xử lý lõm sáp và gợi ý mùi hương phù hợp."
+      }
+    },
+    "knowledge": {
+      "navGroup": "guide",
+      "title": "Nến Sáp Đậu Nành Là Gì? Phân Biệt Sáp Ong & Cách Chọn Mùi | Ourénos",
+      "description": "Kiến thức chuyên sâu: nến sáp đậu nành là gì, phân biệt sáp đậu nành và sáp ong, cấu trúc tháp hương 3 tầng và cách chọn mùi nến thơm theo phòng.",
+      "breadcrumbs": [
+        {
+          "label": "Kiến thức sáp nến & mùi hương"
+        }
+      ],
+      "announcement": {
+        "text": "Kiến thức chuyên gia E-E-A-T · Sáp thực vật, tinh dầu IFRA & 4 giai đoạn tỏa hương",
+        "linkLabel": "Xem cách đốt nến ↗",
+        "linkHref": "huong-dan-su-dung-nen-thom.html"
+      },
+      "hero": {
+        "eyebrow": "Pillar Content · Khoa học về sáp & mùi hương",
+        "titleHtml": "Nến sáp đậu nành là gì?<br><em>Phân biệt sáp, tinh dầu & tháp hương 3 tầng</em>",
+        "lead": "Hiểu đúng bản chất sáp thực vật, chuẩn an toàn IFRA và cơ chế động học tỏa hương giúp bạn chọn được hũ nến lành tính và phù hợp nhất với từng căn phòng."
+      },
+      "tocTitle": "Mục lục chuyên sâu",
+      "sections": [
+        {
+          "id": "sap-dau-nanh",
+          "eyebrow": "01 / Nguyên liệu nền",
+          "heading": "Nến sáp đậu nành là gì?",
+          "paragraphsHtml": [
+            "Sáp đậu nành (Soy Wax) được hydro hóa từ dầu đậu nành thực vật tự nhiên, có điểm nóng chảy thấp hơn paraffin (khoảng 48°C–54°C). Nhờ vậy, nến cháy chậm hơn, ít tỏa nhiệt gắt, không sinh khói đen độc hại và có khả năng giữ tỷ lệ tinh dầu lên đến 6%–10%."
+          ]
+        },
+        {
+          "id": "so-sanh-sap",
+          "eyebrow": "02 / So sánh kỹ thuật",
+          "heading": "Phân biệt sáp đậu nành và sáp ong",
+          "table": {
+            "headers": [
+              "Tiêu chí",
+              "Sáp Đậu Nành (Soy Wax)",
+              "Sáp Ong Tự Nhiên (Beeswax)"
+            ],
+            "rows": [
+              [
+                "Nguồn gốc",
+                "100% thực vật (thuần chay)",
+                "Sản phẩm từ tổ ong tự nhiên"
+              ],
+              [
+                "Mùi nền",
+                "Không mùi, giữ nguyên bản 3 tầng hương",
+                "Có mùi mật ong ấm nhẹ tự nhiên"
+              ],
+              [
+                "Độ tỏa hương",
+                "Giữ hương 6%–10% rất tốt, tỏa êm đều",
+                "Khá đặc, thường phối hợp thêm sáp mềm"
+              ],
+              [
+                "Bề mặt sau đốt",
+                "Mịn, dễ tái phẳng khi đốt đủ bể sáp",
+                "Cứng hơn, điểm nóng chảy cao (~62°C)"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "eo-vs-fo",
+          "eyebrow": "03 / Chuẩn an toàn hô hấp",
+          "heading": "Tinh dầu thiên nhiên (EO) và Hương liệu chuyên dụng chuẩn IFRA (FO)",
+          "paragraphsHtml": [
+            "Tinh dầu thiên nhiên (Essential Oil) mang mùi đơn sắc thuần thực vật nhưng điểm chớp cháy thấp, dễ bay hơi khi gặp nhiệt cao. Trong khi đó, hương liệu làm nến cao cấp (Fragrance Oil) đạt chứng nhận <strong>IFRA</strong> và <strong>không chứa Phthalates</strong> được thiết kế chịu nhiệt ổn định ở 75°C–80°C để tái hiện trọn vẹn 3 tầng hương (Top 30% – Middle 50% – Base 20%)."
+          ]
+        },
+        {
+          "id": "chu-ky-toa-huong",
+          "eyebrow": "04 / Động học tỏa hương",
+          "heading": "4 giai đoạn giải phóng mùi hương theo chu kỳ đốt",
+          "bulletsHtml": [
+            "<strong>Giai đoạn 1 (0–15 phút):</strong> Tầng đầu nhẹ nhất bứt phá khỏi bề mặt sáp (cam bergamot, sả chanh).",
+            "<strong>Giai đoạn 2 (15–45 phút):</strong> Bể sáp lỏng lan rộng toàn mặt cốc, Tầng giữa (hoa nhài, trà trắng, thảo mộc) tỏa đều nhất.",
+            "<strong>Giai đoạn 3 (Từ 60 phút):</strong> Bể sáp đạt nhiệt bão hòa, kích hoạt Tầng cuối (gỗ đàn hương, tuyết tùng, hổ phách).",
+            "<strong>Giai đoạn 4 (0–3 giờ sau khi tắt):</strong> Nhiệt tích tụ trong bể sáp nguội dần tiếp tục đẩy hậu vị trầm ấm lan nhẹ trong không gian."
+          ]
+        },
+        {
+          "id": "chon-mui-theo-phong",
+          "eyebrow": "05 / Ứng dụng không gian",
+          "heading": "Cách chọn mùi nến thơm theo phòng",
+          "bulletsHtml": [
+            "<strong>Phòng ngủ:</strong> Ưu tiên hương gỗ trầm & trà trắng (<a href=\"nen-thom-huong-go.html\" style=\"text-decoration: underline;\">Tĩnh Tâm</a>) hoặc hoa nhài dịu (<a href=\"nen-thom-huong-hoa-tra.html\" style=\"text-decoration: underline;\">Ngày Dịu</a>). Xem chi tiết tại <a href=\"nen-thu-gian-phong-ngu.html\" style=\"text-decoration: underline;\">Nến thư giãn phòng ngủ</a>.",
+            "<strong>Phòng khách & Bàn làm việc:</strong> Ưu tiên nhóm cam chanh, sả chanh & thảo mộc (<a href=\"nen-thom-cam-chanh-thao-moc.html\" style=\"text-decoration: underline;\">Vườn Sớm</a>) để khử mùi và giữ tỉnh táo. Xem thêm tại <a href=\"nen-khu-mui-decor.html\" style=\"text-decoration: underline;\">Nến khử mùi & decor</a>."
+          ]
+        }
+      ]
+    },
+    "policy": {
+      "navGroup": "about",
+      "title": "Chính Sách Đổi Trả, Vận Chuyển & Bảo Mật Thông Tin | Ourénos",
+      "description": "Chính sách đổi trả nến thơm trong 7 ngày, giao hàng toàn quốc và quyền riêng tư tại Ourénos. Tư vấn và xử lý đơn trực tiếp qua Facebook, Zalo, TikTok.",
+      "breadcrumbs": [
+        {
+          "label": "Chính sách"
+        }
+      ],
+      "announcement": {
+        "text": "Minh bạch đổi trả & vận chuyển · Không thu thập thanh toán tự động trên web",
+        "linkLabel": "Liên hệ ↗",
+        "linkHref": "lien-he.html"
+      },
+      "hero": {
+        "eyebrow": "Pháp lý & Hỗ trợ khách hàng",
+        "titleHtml": "Chính sách đổi trả,<br><em>vận chuyển & bảo mật</em>",
+        "lead": "Website hiện chỉ đóng vai trò giới thiệu sản phẩm và kiến thức mùi hương. Mọi trao đổi đặt nến, giao nhận và bảo hành đều được xác nhận trực tiếp qua Facebook, Zalo hoặc TikTok."
+      },
+      "tocTitle": "Mục lục",
+      "sections": [
+        {
+          "id": "van-chuyen",
+          "eyebrow": "01 / Giao nhận",
+          "heading": "Chính sách vận chuyển toàn quốc",
+          "bulletsHtml": [
+            "<strong>Nội thành TP. Hồ Chí Minh:</strong> Hỏa tốc trong ngày hoặc 1–2 ngày làm việc sau khi xác nhận qua Zalo / Facebook.",
+            "<strong>Các tỉnh thành khác:</strong> Đóng gói chống sốc 3 lớp, thời gian dự kiến 2–5 ngày làm việc.",
+            "<strong>Phí giao hàng:</strong> Được thông báo minh bạch trực tiếp trong cuộc trò chuyện tư vấn trước khi bạn xác nhận gửi hàng."
+          ]
+        },
+        {
+          "id": "doi-tra",
+          "eyebrow": "02 / Hỗ trợ đổi mới",
+          "heading": "Chính sách đổi trả nến thơm",
+          "paragraphsHtml": [
+            "Do nến thủy tinh dễ vỡ trong quá trình vận chuyển đường dài, Ourénos cam kết <strong>đổi mới 100% miễn phí</strong> nếu hũ nến bị nứt vỡ, chảy biến dạng hoặc sai mùi hương đã chốt."
+          ],
+          "bulletsHtml": [
+            "Vui lòng quay video mở hộp và nhắn qua Zalo / Facebook trong vòng <strong>7 ngày</strong> kể từ khi nhận hàng.",
+            "Studio gửi hũ mới thay thế mà không thu thêm bất kỳ chi phí phát sinh nào."
+          ]
+        },
+        {
+          "id": "bao-mat",
+          "eyebrow": "03 / An toàn dữ liệu",
+          "heading": "Chính sách bảo mật thông tin",
+          "paragraphsHtml": [
+            "Website không thu thập thẻ thanh toán, không yêu cầu đăng ký tài khoản và không lưu dữ liệu giỏ hàng. Mọi thông tin địa chỉ giao nhận bạn trao đổi qua Zalo hoặc Facebook chỉ được dùng để giao hàng và viết thiệp theo đúng yêu cầu của bạn."
+          ]
+        }
+      ],
+      "supportSection": {
+        "id": "kenh-ho-tro",
+        "eyebrow": "04 / Hỗ trợ nhanh",
+        "heading": "Kênh tiếp nhận phản hồi chính thức",
+        "tocLabel": "4. Kênh hỗ trợ chính thức"
+      }
+    },
+    "notFound": {
+      "navGroup": "home",
+      "title": "404 — Không Tìm Thấy Trang | Ourénos",
+      "description": "Trang bạn tìm kiếm không tồn tại. Khám phá bộ sưu tập nến thơm thủ công Ourénos hoặc liên hệ Facebook, Zalo, TikTok.",
+      "eyebrow": "Lỗi 404 · Đường dẫn không tồn tại",
+      "titleHtml": "Khoảng lặng này <em>đã chuyển sang trang mới</em>",
+      "lead": "Liên kết bạn truy cập có thể đã thay đổi hoặc không còn khả dụng. Mời bạn quay lại khám phá các dòng nến thơm nổi bật hoặc nhắn tin trực tiếp với Ourénos.",
+      "primaryLabel": "Về Trang chủ ↗",
+      "primaryHref": "index.html",
+      "secondaryLabel": "Xem Danh mục nến thơm",
+      "secondaryHref": "san-pham.html"
+    }
+  }
+}

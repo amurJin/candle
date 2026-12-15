@@ -1,0 +1,39 @@
+server {
+    listen 80;
+    server_name ourenos.vn www.ourenos.vn;
+    return 301 https://ourenos.vn$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name www.ourenos.vn;
+    return 301 https://ourenos.vn$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name ourenos.vn;
+    root /var/www/ourenos;
+    index index.html;
+
+    # Chặn index qua HTTP Header cho toàn bộ tài nguyên
+    add_header X-Robots-Tag "noindex, nofollow" always;
+
+    # Clean URL không đuôi .html
+    location / {
+        try_files $uri $uri/ $uri.html =404;
+    }
+
+    # Ma trận ánh xạ 301 Redirect từ phiên bản cũ sang chuẩn SEO
+    location = /products.html       { return 301 /san-pham; }
+    location = /product-detail.html { return 301 /nen-thom-huong-go; }
+    location = /needs.html          { return 301 /nen-thu-gian-phong-ngu; }
+    location = /journal.html        { return 301 /huong-dan-su-dung-nen-thom; }
+    location = /policy.html         { return 301 /chinh-sach; }
+
+    # Trang báo lỗi 404 giữ nguyên HTTP status 404
+    error_page 404 /404.html;
+    location = /404.html {
+        internal;
+    }
+}

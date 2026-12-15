@@ -1,0 +1,230 @@
+[
+  {
+    "id": "tinh-tam",
+    "slug": "nen-thom-huong-go.html",
+    "featured": true,
+    "name": "Tĩnh Tâm — Hương Gỗ Đàn Hương & Tuyết Tùng",
+    "shortName": "Tĩnh Tâm",
+    "eyebrow": "Dòng Hương Gỗ Trầm · Signature Collection",
+    "cardEyebrow": "Hương Gỗ · 220g",
+    "category": "go",
+    "categoryLabel": "Hương Gỗ Ấm",
+    "price": 680000,
+    "priceFormatted": "₫ 680.000",
+    "priceNote": "Giá tham khảo · Kèm hộp & thiệp",
+    "weight": "220g",
+    "burnHours": "45 giờ",
+    "cureDays": "14 ngày",
+    "badge": "Bán chạy",
+    "botanicalTag": "100% Sáp Đậu Nành · IFRA",
+    "jarClass": "jar-amber",
+    "jarLabel": "OURÉNOS\nTĨNH TÂM",
+    "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=800&q=85",
+    "imageAlt": "Nến thơm sáp đậu nành hương gỗ đàn hương Tĩnh Tâm 220g",
+    "gallery": [
+      {
+        "src": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=85",
+        "thumb": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=360&q=80",
+        "alt": "Nến thơm hương gỗ đàn hương Tĩnh Tâm",
+        "caption": "No. 03 — Tĩnh Tâm (Gỗ Đàn Hương & Trà Trắng)"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=85",
+        "thumb": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=360&q=80",
+        "alt": "Nến thơm gỗ thông Mưa Trên Hiên",
+        "caption": "No. 04 — Mưa Trên Hiên (Gỗ Thông & Đất Ẩm)"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85",
+        "thumb": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=360&q=80",
+        "alt": "Không gian đốt nến hương gỗ trầm ấm",
+        "caption": "Không gian phòng ngủ cùng ánh nến gỗ trầm"
+      }
+    ],
+    "notes": [
+      { "tier": "Tầng đầu (30%)", "value": "Cam Bergamot tươi sáng" },
+      { "tier": "Tầng giữa (50%)", "value": "Trà Trắng · Hoa Nhài dịu êm" },
+      { "tier": "Tầng cuối (20%)", "value": "Gỗ Đàn Hương · Tuyết Tùng · Xạ Hương" }
+    ],
+    "rating": { "score": "4.9 / 5", "count": 28 },
+    "review": {
+      "quote": "“Mùi gỗ đàn hương rất êm, không ngọt gắt. Thắp lên là muốn ở nhà cả tối.”",
+      "author": "Minh Anh · Khách hàng tại TP. Hồ Chí Minh"
+    },
+    "needs": ["ngu", "thugian"],
+    "needBadge": "Giảm stress sâu · Gỗ trầm ấm",
+    "summary": "Cam bergamot · Trà trắng · Gỗ đàn hương · 45 giờ cháy",
+    "lead": "Một khoảng lặng ấm áp cho buổi tối đọc sách hoặc phòng ngủ 15–25m². Cân bằng giữa trà trắng thanh tao và gỗ đàn hương, tuyết tùng trầm lắng.",
+    "accordions": [
+      {
+        "title": "Biến thể cùng dòng: Mưa Trên Hiên (Gỗ Thông & Đất Ẩm)",
+        "body": "Mưa Trên Hiên (220g — ₫ 680.000): Tầng đầu lá violet, tầng giữa gỗ thông & cỏ vetiver, tầng cuối đất ẩm & hổ phách. Mát dịu hơn Tĩnh Tâm, phù hợp cho phòng kín cần làm sạch mùi ẩm.",
+        "open": true
+      },
+      {
+        "title": "Hướng dẫn đốt chuẩn để bảo toàn tầng hương gỗ",
+        "body": "Lần đầu đốt 1–2 giờ cho bể sáp tan đều chạm thành ly (Memory Ring). Tỉa bấc còn 4–6mm trước mỗi lần thắp và tắt nến bằng chuông chụp hoặc dìm bấc để không sinh khói đen.",
+        "open": false
+      },
+      {
+        "title": "Thành phần & Chứng nhận an toàn IFRA",
+        "body": "100% sáp đậu nành thực vật, bấc cotton không lõi chì, tinh dầu đạt chuẩn Hiệp hội Hương liệu Quốc tế IFRA và không chứa Phthalates.",
+        "open": false
+      }
+    ]
+  },
+  {
+    "id": "mua-tren-hien",
+    "slug": "nen-thom-huong-go.html#mua-tren-hien",
+    "featured": false,
+    "name": "Mưa Trên Hiên — Gỗ Thông & Đất Ẩm",
+    "shortName": "Mưa Trên Hiên",
+    "eyebrow": "Dòng Hương Gỗ Mát · 220g",
+    "cardEyebrow": "Hương Gỗ · 220g",
+    "category": "go",
+    "categoryLabel": "Hương Gỗ Ấm",
+    "price": 680000,
+    "priceFormatted": "₫ 680.000",
+    "priceNote": "Giá tham khảo · 220g / 45 giờ cháy",
+    "weight": "220g",
+    "burnHours": "45 giờ",
+    "cureDays": "14 ngày",
+    "badge": "Thư thái",
+    "botanicalTag": "Sáp Thực Vật · Chuẩn IFRA",
+    "jarClass": "jar-beige",
+    "jarLabel": "OURÉNOS\nMƯA HIÊN",
+    "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=85",
+    "imageAlt": "Nến thơm gỗ thông đất ẩm Mưa Trên Hiên 220g",
+    "notes": [
+      { "tier": "Tầng đầu (30%)", "value": "Lá Violet · Sương Sớm" },
+      { "tier": "Tầng giữa (50%)", "value": "Gỗ Thông · Cỏ Vetiver" },
+      { "tier": "Tầng cuối (20%)", "value": "Đất Ẩm · Hổ Phách · Tuyết Tùng" }
+    ],
+    "needs": ["ngu", "khumui"],
+    "needBadge": "Dịu mát ngày mưa · Gỗ & Thảo mộc",
+    "summary": "Lá violet · Gỗ thông · Đất ẩm & hổ phách · 45 giờ cháy",
+    "lead": "Dành cho những đêm khó ngủ vì oi bức hoặc suy nghĩ nhiều. Nốt lá violet và gỗ thông mang cảm giác căn phòng vừa được cơn mưa dịu đi qua."
+  },
+  {
+    "id": "ngay-diu",
+    "slug": "nen-thom-huong-hoa-tra.html",
+    "featured": true,
+    "name": "Ngày Dịu — Trà Trắng, Hoa Nhài & Hồng Pháp",
+    "shortName": "Ngày Dịu",
+    "eyebrow": "Dòng Hoa & Trà · Thanh Khiết & Thư Thái",
+    "cardEyebrow": "Hoa & Trà · 220g",
+    "category": "hoa-tra",
+    "categoryLabel": "Hương Hoa & Trà",
+    "price": 680000,
+    "priceFormatted": "₫ 680.000",
+    "priceNote": "Giá tham khảo · 220g / 45 giờ cháy",
+    "weight": "220g",
+    "burnHours": "45 giờ",
+    "cureDays": "14 ngày",
+    "badge": "Dịu êm",
+    "botanicalTag": "Không Phthalates · Chuẩn IFRA",
+    "jarClass": "jar-cocoa",
+    "jarLabel": "OURÉNOS\nNGÀY DỊU",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=85",
+    "imageAlt": "Nến thơm hoa nhài và trà trắng Ngày Dịu 220g",
+    "notes": [
+      { "tier": "Tầng đầu (30%)", "value": "Quả Lê Chín · Lá Trà Xanh" },
+      { "tier": "Tầng giữa (50%)", "value": "Hoa Nhài · Hoa Hồng Pháp · Trà Trắng" },
+      { "tier": "Tầng cuối (20%)", "value": "Gỗ Cashmere · Hổ Phách Trắng" }
+    ],
+    "rating": { "score": "4.9 / 5", "count": 22 },
+    "needs": ["ngu", "quatang"],
+    "needBadge": "Êm ái, thanh khiết · Hoa & Trà",
+    "summary": "Hoa nhài · Hồng Pháp · Gỗ cashmere · 45 giờ cháy",
+    "lead": "Sự nhẹ nhàng như buổi sớm nắng dịu qua rèm vải linen. Hoa nhài và hoa hồng Pháp được làm mềm bằng lá trà xanh và gỗ cashmere mịn màng."
+  },
+  {
+    "id": "vuon-som",
+    "slug": "nen-thom-cam-chanh-thao-moc.html",
+    "featured": true,
+    "name": "Vườn Sớm — Sả Chanh, Bergamot & Thảo Mộc",
+    "shortName": "Vườn Sớm",
+    "eyebrow": "Dòng Tươi Mát · Khử Mùi & Tập Trung",
+    "cardEyebrow": "Cam & Thảo Mộc · 220g",
+    "category": "cam-thao-moc",
+    "categoryLabel": "Cam Chanh & Thảo Mộc",
+    "price": 680000,
+    "priceFormatted": "₫ 680.000",
+    "priceNote": "Giá tham khảo · 220g / 45 giờ cháy",
+    "weight": "220g",
+    "burnHours": "45 giờ",
+    "cureDays": "14 ngày",
+    "badge": "Tươi mới",
+    "botanicalTag": "Botanical Blend · Tinh Dầu Tự Nhiên",
+    "jarClass": "jar-forest",
+    "jarLabel": "OURÉNOS\nVƯỜN SỚM",
+    "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=85",
+    "imageAlt": "Nến thơm thảo mộc tươi cam chanh Vườn Sớm 220g",
+    "notes": [
+      { "tier": "Tầng đầu (30%)", "value": "Cam Bergamot · Sả Chanh Tươi" },
+      { "tier": "Tầng giữa (50%)", "value": "Hương Thảo · Lá Xô Thơm · Cam Quế Dịu" },
+      { "tier": "Tầng cuối (20%)", "value": "Gỗ Tuyết Tùng · Rêu Sồi" }
+    ],
+    "needs": ["taptrung", "khumui"],
+    "summary": "Sả chanh · Bergamot · Hương thảo · Tuyết tùng · 45 giờ",
+    "lead": "Tái tạo năng lượng ngay tại bàn làm việc hoặc phòng khách. Nốt sả chanh và cam bergamot giúp thanh lọc mùi ẩm, trong khi hương thảo và gỗ tuyết tùng giữ sự tỉnh táo bền bỉ."
+  },
+  {
+    "id": "set-signature",
+    "slug": "set-qua-nen-thom-signature.html",
+    "featured": false,
+    "name": "Set Quà Nến Thơm Signature Kèm Phụ Kiện",
+    "shortName": "Set Quà Signature",
+    "eyebrow": "Combo Quà Tặng Trọn Gói",
+    "cardEyebrow": "Combo Cao Cấp",
+    "category": "qua-tang",
+    "categoryLabel": "Set Quà Tặng",
+    "price": 1190000,
+    "priceFormatted": "₫ 1.190.000",
+    "priceNote": "Trọn bộ 4 món · Miễn phí viết thiệp",
+    "weight": "220g + Phụ kiện",
+    "burnHours": "45 giờ",
+    "cureDays": "14 ngày",
+    "badge": "Quà tặng",
+    "botanicalTag": "Gói Quà Thủ Công · Thiệp Viết Tay",
+    "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=85",
+    "imageAlt": "Set quà nến thơm Signature kèm kéo tỉa bấc và khay gốm",
+    "notes": [
+      { "tier": "01 · Nến 220g", "value": "Tùy chọn Tĩnh Tâm / Ngày Dịu / Vườn Sớm / Mưa Trên Hiên" },
+      { "tier": "02 · Kéo tỉa bấc", "value": "Thép không gỉ hoàn thiện màu đồng ấm" },
+      { "tier": "03 · Khay gốm", "value": "Khay gốm men cát thủ công đỡ hũ nến" },
+      { "tier": "04 · Hộp & Thiệp", "value": "Hộp giấy mỹ thuật lót rơm gỗ + thiệp viết tay" }
+    ],
+    "needs": ["quatang", "doanhnghiep"],
+    "summary": "1 Nến 220g tùy chọn · Kéo cắt bấc đồng · Khay gốm · Thiệp tay",
+    "lead": "Món quà sẵn sàng trao tay cho sinh nhật, tân gia hoặc kỷ niệm. Đầy đủ cả trải nghiệm mùi hương và bộ dụng cụ giúp người nhận chăm sóc ngọn nến đúng chuẩn."
+  },
+  {
+    "id": "phu-kien-cham-nen",
+    "slug": "phu-kien-nen-thom.html",
+    "featured": false,
+    "name": "Bộ Phụ Kiện Chăm Sóc Nến Chuyên Dụng",
+    "shortName": "Bộ Phụ Kiện Nến",
+    "eyebrow": "Cross-sell · Dụng cụ chuyên dụng",
+    "cardEyebrow": "Chăm Sóc Nến",
+    "category": "phu-kien",
+    "categoryLabel": "Phụ Kiện Nến",
+    "price": 320000,
+    "priceFormatted": "Từ ₫ 320.000",
+    "priceNote": "Bán lẻ từng món hoặc ghép cùng hũ nến",
+    "weight": "Thép không gỉ & Gốm",
+    "burnHours": "Sử dụng lâu dài",
+    "badge": "Phụ kiện",
+    "botanicalTag": "Dập Lửa Không Khói · Bền Bỉ",
+    "image": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800&q=85",
+    "imageAlt": "Bộ phụ kiện chăm sóc nến: đèn đốt, kéo cắt bấc, chuông chụp tắt nến",
+    "notes": [
+      { "tier": "Kéo tỉa bấc", "value": "Cắt chuẩn 4–6mm tránh cháy khét tinh dầu" },
+      { "tier": "Chuông chụp", "value": "Ngắt oxy dập lửa không khói đen" },
+      { "tier": "Đèn đốt nến", "value": "Điều chỉnh độ sáng halogen không dùng lửa trần" }
+    ],
+    "needs": ["chamsoc"],
+    "summary": "Kéo tỉa bấc 5mm · Chuông chụp tắt nến · Dìm bấc · Đèn đốt nến",
+    "lead": "Để giữ ngọn lửa ổn định và không làm khói đen phá hủy tầng hương cuối, hãy kết hợp nến thơm cùng kéo tỉa bấc 4–6mm, chuông chụp tắt nến hoặc đèn đốt nến."
+  }
+]

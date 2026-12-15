@@ -1,0 +1,27 @@
+RewriteEngine On
+RewriteBase /
+
+# Bắt buộc HTTPS và non-WWW
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+RewriteRule ^(.*)$ https://ourenos.com/$1 [L,R=301]
+
+# 301 Redirect các đường dẫn cũ sang Clean URL chuẩn SEO
+Redirect 301 /products.html /san-pham
+Redirect 301 /product-detail.html /nen-thom-huong-go
+Redirect 301 /needs.html /nen-thu-gian-phong-ngu
+Redirect 301 /journal.html /huong-dan-su-dung-nen-thom
+Redirect 301 /policy.html /chinh-sach
+
+# Rewrite Clean URL (Ẩn phần mở rộng .html)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# Trang báo lỗi 404 chuẩn SEO
+ErrorDocument 404 /404.html
+
+# Chặn index qua HTTP Header cho toàn bộ tệp (HTML, PDF, JSON, hình ảnh)
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
